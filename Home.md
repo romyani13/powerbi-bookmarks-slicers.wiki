@@ -2,7 +2,7 @@ Welcome to the powerbi-bookmarks-slicers wiki!
 
 Below are the usage of two important interactive feature in Power BI :
 
-1. **## Bookmarks **- Bookmarks in Power BI capture the current state of a report page—this includes filters, slicers, visibility of visuals, and navigation. In this dashboard, bookmarks have been utilized to:
+1. ****## Bookmarks** **- Bookmarks in Power BI capture the current state of a report page—this includes filters, slicers, visibility of visuals, and navigation. In this dashboard, bookmarks have been utilized to:
 
 * Toggle between different chart types (e.g., Line ↔ Column for Amount and Remaining Balance)
 
